@@ -1,0 +1,173 @@
+BASE Model Event Detection Log for ../test_video.mp4
+Model: openai/clip-vit-base-patch32 (FP32)
+Events to detect: ['a person walking on foot', 'person going on two wheeler', 'a vehicle stopping', 'a crowded scene']
+
+Time: 0.50s | Event: a vehicle stopping   | Conf: 0.89
+Time: 1.84s | Event: person going on two wheeler | Conf: 0.77
+Time: 3.00s | Event: a crowded scene      | Conf: 0.94
+Time: 3.84s | Event: a person walking on foot | Conf: 0.81
+Time: 5.17s | Event: person going on two wheeler | Conf: 0.90
+Time: 5.34s | Event: person going on two wheeler | Conf: 0.88
+Time: 5.51s | Event: a person walking on foot | Conf: 0.87
+Time: 5.84s | Event: a person walking on foot | Conf: 0.99
+Time: 6.01s | Event: a vehicle stopping   | Conf: 0.76
+Time: 6.84s | Event: a person walking on foot | Conf: 0.81
+Time: 8.68s | Event: a person walking on foot | Conf: 0.78
+Time: 10.01s | Event: a crowded scene      | Conf: 0.88
+Time: 10.51s | Event: person going on two wheeler | Conf: 0.95
+Time: 11.18s | Event: a vehicle stopping   | Conf: 0.87
+Time: 11.34s | Event: a crowded scene      | Conf: 0.79
+Time: 12.01s | Event: a person walking on foot | Conf: 0.83
+Time: 12.35s | Event: a vehicle stopping   | Conf: 0.84
+Time: 13.01s | Event: a vehicle stopping   | Conf: 0.99
+Time: 13.51s | Event: a vehicle stopping   | Conf: 0.87
+Time: 13.85s | Event: a crowded scene      | Conf: 0.97
+Time: 15.85s | Event: a vehicle stopping   | Conf: 0.97
+Time: 16.18s | Event: a crowded scene      | Conf: 0.99
+Time: 16.68s | Event: a person walking on foot | Conf: 0.78
+Time: 16.85s | Event: a crowded scene      | Conf: 0.89
+Time: 17.85s | Event: a person walking on foot | Conf: 0.86
+Time: 18.35s | Event: person going on two wheeler | Conf: 0.78
+Time: 19.35s | Event: a vehicle stopping   | Conf: 0.82
+Time: 19.52s | Event: a person walking on foot | Conf: 0.88
+Time: 20.52s | Event: person going on two wheeler | Conf: 0.95
+Time: 21.02s | Event: person going on two wheeler | Conf: 0.88
+Time: 21.52s | Event: person going on two wheeler | Conf: 0.81
+Time: 21.69s | Event: person going on two wheeler | Conf: 0.89
+Time: 21.86s | Event: a vehicle stopping   | Conf: 0.97
+Time: 22.52s | Event: person going on two wheeler | Conf: 0.82
+Time: 22.69s | Event: a person walking on foot | Conf: 0.75
+Time: 23.02s | Event: person going on two wheeler | Conf: 0.94
+Time: 23.36s | Event: a vehicle stopping   | Conf: 0.93
+Time: 23.69s | Event: person going on two wheeler | Conf: 0.75
+Time: 24.02s | Event: a crowded scene      | Conf: 0.95
+Time: 25.69s | Event: a person walking on foot | Conf: 0.76
+Time: 25.86s | Event: person going on two wheeler | Conf: 0.75
+Time: 26.03s | Event: a vehicle stopping   | Conf: 0.82
+Time: 26.19s | Event: person going on two wheeler | Conf: 0.93
+Time: 26.36s | Event: a vehicle stopping   | Conf: 0.83
+Time: 26.53s | Event: person going on two wheeler | Conf: 0.90
+Time: 27.19s | Event: a vehicle stopping   | Conf: 0.89
+Time: 27.53s | Event: person going on two wheeler | Conf: 0.96
+Time: 27.86s | Event: a vehicle stopping   | Conf: 0.84
+Time: 28.03s | Event: a person walking on foot | Conf: 0.81
+Time: 28.19s | Event: person going on two wheeler | Conf: 0.80
+Time: 29.03s | Event: a person walking on foot | Conf: 0.93
+Time: 29.53s | Event: person going on two wheeler | Conf: 0.92
+Time: 30.53s | Event: a person walking on foot | Conf: 0.77
+Time: 30.70s | Event: person going on two wheeler | Conf: 0.78
+Time: 30.86s | Event: person going on two wheeler | Conf: 0.79
+Time: 31.36s | Event: person going on two wheeler | Conf: 0.95
+Time: 31.53s | Event: a crowded scene      | Conf: 0.87
+Time: 31.87s | Event: a crowded scene      | Conf: 0.79
+Time: 32.20s | Event: a person walking on foot | Conf: 0.94
+Time: 32.53s | Event: a crowded scene      | Conf: 0.98
+Time: 33.53s | Event: a crowded scene      | Conf: 0.75
+Time: 33.87s | Event: a vehicle stopping   | Conf: 0.77
+Time: 34.53s | Event: a person walking on foot | Conf: 0.77
+Time: 34.87s | Event: a vehicle stopping   | Conf: 0.93
+Time: 35.20s | Event: a person walking on foot | Conf: 0.87
+Time: 35.70s | Event: a crowded scene      | Conf: 0.79
+Time: 37.04s | Event: a crowded scene      | Conf: 0.96
+Time: 37.37s | Event: a vehicle stopping   | Conf: 0.97
+Time: 38.54s | Event: a vehicle stopping   | Conf: 0.89
+Time: 39.21s | Event: a vehicle stopping   | Conf: 0.99
+Time: 39.87s | Event: person going on two wheeler | Conf: 0.79
+Time: 40.21s | Event: a crowded scene      | Conf: 0.87
+Time: 40.37s | Event: a crowded scene      | Conf: 0.96
+Time: 41.21s | Event: person going on two wheeler | Conf: 0.90
+Time: 41.37s | Event: a vehicle stopping   | Conf: 0.90
+Time: 43.21s | Event: person going on two wheeler | Conf: 0.95
+Time: 44.04s | Event: a vehicle stopping   | Conf: 0.98
+Time: 45.55s | Event: person going on two wheeler | Conf: 0.95
+Time: 45.71s | Event: person going on two wheeler | Conf: 0.82
+Time: 46.55s | Event: a crowded scene      | Conf: 0.90
+Time: 46.71s | Event: person going on two wheeler | Conf: 0.78
+Time: 46.88s | Event: a person walking on foot | Conf: 0.81
+Time: 47.21s | Event: a crowded scene      | Conf: 0.76
+Time: 47.71s | Event: a vehicle stopping   | Conf: 0.93
+Time: 48.21s | Event: person going on two wheeler | Conf: 0.79
+Time: 48.55s | Event: person going on two wheeler | Conf: 0.95
+Time: 48.88s | Event: a vehicle stopping   | Conf: 0.96
+Time: 49.22s | Event: a vehicle stopping   | Conf: 0.91
+Time: 49.38s | Event: a vehicle stopping   | Conf: 0.90
+Time: 49.88s | Event: person going on two wheeler | Conf: 0.82
+Time: 50.05s | Event: person going on two wheeler | Conf: 0.93
+Time: 50.38s | Event: a vehicle stopping   | Conf: 0.82
+Time: 50.55s | Event: person going on two wheeler | Conf: 0.83
+Time: 50.88s | Event: a vehicle stopping   | Conf: 0.89
+Time: 52.05s | Event: a person walking on foot | Conf: 0.86
+Time: 53.05s | Event: person going on two wheeler | Conf: 0.87
+Time: 53.72s | Event: a crowded scene      | Conf: 0.82
+Time: 54.39s | Event: a crowded scene      | Conf: 0.94
+Time: 54.55s | Event: person going on two wheeler | Conf: 0.79
+Time: 54.72s | Event: a person walking on foot | Conf: 0.76
+Time: 55.05s | Event: a person walking on foot | Conf: 0.81
+Time: 55.39s | Event: a crowded scene      | Conf: 0.95
+Time: 56.22s | Event: a crowded scene      | Conf: 0.89
+Time: 56.89s | Event: a crowded scene      | Conf: 0.93
+Time: 57.06s | Event: person going on two wheeler | Conf: 0.75
+Time: 57.39s | Event: a vehicle stopping   | Conf: 0.85
+Time: 57.56s | Event: person going on two wheeler | Conf: 0.76
+Time: 57.72s | Event: a person walking on foot | Conf: 0.90
+Time: 57.89s | Event: person going on two wheeler | Conf: 0.92
+Time: 58.06s | Event: a vehicle stopping   | Conf: 0.95
+Time: 58.73s | Event: a person walking on foot | Conf: 0.82
+Time: 58.89s | Event: person going on two wheeler | Conf: 0.82
+Time: 59.56s | Event: a person walking on foot | Conf: 0.94
+Time: 60.89s | Event: a person walking on foot | Conf: 0.93
+Time: 61.56s | Event: a person walking on foot | Conf: 0.75
+Time: 61.73s | Event: a vehicle stopping   | Conf: 0.90
+Time: 62.23s | Event: a vehicle stopping   | Conf: 0.89
+Time: 62.73s | Event: person going on two wheeler | Conf: 0.87
+Time: 63.56s | Event: a person walking on foot | Conf: 0.94
+Time: 63.90s | Event: a vehicle stopping   | Conf: 0.85
+Time: 64.40s | Event: a vehicle stopping   | Conf: 0.90
+Time: 64.73s | Event: person going on two wheeler | Conf: 0.82
+Time: 65.73s | Event: a vehicle stopping   | Conf: 0.95
+Time: 67.57s | Event: a vehicle stopping   | Conf: 0.88
+Time: 68.07s | Event: person going on two wheeler | Conf: 0.80
+Time: 68.40s | Event: a person walking on foot | Conf: 0.82
+Time: 69.57s | Event: a crowded scene      | Conf: 0.95
+Time: 69.74s | Event: a crowded scene      | Conf: 0.80
+Time: 69.90s | Event: a crowded scene      | Conf: 0.85
+Time: 70.57s | Event: person going on two wheeler | Conf: 0.88
+Time: 71.40s | Event: a person walking on foot | Conf: 0.98
+Time: 71.74s | Event: a person walking on foot | Conf: 0.83
+Time: 71.91s | Event: a crowded scene      | Conf: 0.98
+Time: 72.07s | Event: a person walking on foot | Conf: 0.89
+Time: 72.24s | Event: a crowded scene      | Conf: 0.86
+Time: 72.74s | Event: a crowded scene      | Conf: 0.81
+Time: 73.07s | Event: a vehicle stopping   | Conf: 0.99
+Time: 73.24s | Event: a crowded scene      | Conf: 0.88
+Time: 74.24s | Event: a vehicle stopping   | Conf: 0.78
+Time: 74.74s | Event: a person walking on foot | Conf: 0.79
+Time: 75.08s | Event: a crowded scene      | Conf: 0.77
+Time: 75.41s | Event: a person walking on foot | Conf: 0.90
+Time: 75.91s | Event: person going on two wheeler | Conf: 0.76
+Time: 76.58s | Event: a person walking on foot | Conf: 0.81
+Time: 76.74s | Event: person going on two wheeler | Conf: 0.88
+Time: 77.08s | Event: a crowded scene      | Conf: 0.92
+Time: 77.41s | Event: a person walking on foot | Conf: 0.88
+Time: 77.58s | Event: a person walking on foot | Conf: 0.88
+Time: 78.08s | Event: person going on two wheeler | Conf: 0.79
+Time: 78.24s | Event: a vehicle stopping   | Conf: 0.79
+Time: 79.25s | Event: a vehicle stopping   | Conf: 0.80
+Time: 79.91s | Event: a person walking on foot | Conf: 0.79
+Time: 80.08s | Event: person going on two wheeler | Conf: 0.95
+Time: 81.25s | Event: a crowded scene      | Conf: 0.81
+Time: 81.75s | Event: person going on two wheeler | Conf: 0.93
+Time: 82.25s | Event: a person walking on foot | Conf: 0.91
+Time: 82.58s | Event: a person walking on foot | Conf: 0.90
+Time: 82.92s | Event: a vehicle stopping   | Conf: 0.84
+Time: 83.25s | Event: person going on two wheeler | Conf: 0.75
+Time: 83.42s | Event: a person walking on foot | Conf: 0.99
+Time: 83.58s | Event: a person walking on foot | Conf: 0.97
+Time: 84.58s | Event: a person walking on foot | Conf: 0.85
+Time: 84.75s | Event: person going on two wheeler | Conf: 0.84
+Time: 84.92s | Event: person going on two wheeler | Conf: 0.93
+Time: 85.42s | Event: person going on two wheeler | Conf: 0.84
+Time: 85.75s | Event: a person walking on foot | Conf: 0.94
+Time: 86.09s | Event: a person walking on foot | Conf: 0.89
+Time: 87.25s | Event: a vehicle stopping   | Conf: 0.90
+Time: 87.92s | Event: a crowded scene      | Conf: 0.91

@@ -1,0 +1,161 @@
+Event Detection Log for media/test_video.mp4 using BASE model (SIMULATION)
+Events to detect: ['person riding a bicycle', 'person riding a motorcycle', 'a vehicle stopping', 'a crowded scene']
+
+Time: 0.17s | Event: a vehicle stopping        | Conf: 0.87
+Time: 0.33s | Event: a vehicle stopping        | Conf: 0.73
+Time: 0.67s | Event: person riding a bicycle   | Conf: 0.81
+Time: 0.83s | Event: person riding a motorcycle | Conf: 0.79
+Time: 2.50s | Event: a vehicle stopping        | Conf: 0.81
+Time: 2.67s | Event: a crowded scene           | Conf: 0.72
+Time: 3.00s | Event: person riding a motorcycle | Conf: 0.78
+Time: 3.34s | Event: a crowded scene           | Conf: 0.91
+Time: 3.50s | Event: a vehicle stopping        | Conf: 0.90
+Time: 3.67s | Event: person riding a bicycle   | Conf: 0.94
+Time: 4.34s | Event: a vehicle stopping        | Conf: 0.82
+Time: 4.67s | Event: a vehicle stopping        | Conf: 0.70
+Time: 7.01s | Event: a crowded scene           | Conf: 0.76
+Time: 7.17s | Event: a vehicle stopping        | Conf: 0.71
+Time: 7.67s | Event: a crowded scene           | Conf: 0.71
+Time: 8.84s | Event: a vehicle stopping        | Conf: 0.93
+Time: 9.01s | Event: a vehicle stopping        | Conf: 0.97
+Time: 9.18s | Event: a vehicle stopping        | Conf: 0.96
+Time: 9.68s | Event: a crowded scene           | Conf: 0.78
+Time: 10.01s | Event: a crowded scene           | Conf: 0.91
+Time: 10.34s | Event: person riding a bicycle   | Conf: 0.94
+Time: 10.51s | Event: a crowded scene           | Conf: 0.84
+Time: 11.01s | Event: a vehicle stopping        | Conf: 0.72
+Time: 12.01s | Event: a vehicle stopping        | Conf: 0.96
+Time: 12.18s | Event: person riding a bicycle   | Conf: 0.77
+Time: 12.68s | Event: person riding a motorcycle | Conf: 0.75
+Time: 12.85s | Event: a vehicle stopping        | Conf: 0.80
+Time: 13.01s | Event: a vehicle stopping        | Conf: 0.96
+Time: 13.68s | Event: a crowded scene           | Conf: 0.99
+Time: 14.18s | Event: person riding a bicycle   | Conf: 0.79
+Time: 15.02s | Event: a vehicle stopping        | Conf: 0.93
+Time: 15.85s | Event: a vehicle stopping        | Conf: 0.84
+Time: 16.52s | Event: a crowded scene           | Conf: 0.96
+Time: 16.68s | Event: a crowded scene           | Conf: 0.97
+Time: 16.85s | Event: a crowded scene           | Conf: 0.72
+Time: 17.35s | Event: person riding a motorcycle | Conf: 0.90
+Time: 17.52s | Event: person riding a bicycle   | Conf: 0.78
+Time: 17.68s | Event: a crowded scene           | Conf: 0.79
+Time: 17.85s | Event: a vehicle stopping        | Conf: 0.82
+Time: 18.18s | Event: a vehicle stopping        | Conf: 0.97
+Time: 19.19s | Event: a crowded scene           | Conf: 0.92
+Time: 19.35s | Event: a vehicle stopping        | Conf: 0.99
+Time: 20.52s | Event: a vehicle stopping        | Conf: 0.80
+Time: 21.19s | Event: a vehicle stopping        | Conf: 0.83
+Time: 21.86s | Event: a crowded scene           | Conf: 0.83
+Time: 22.52s | Event: a vehicle stopping        | Conf: 0.95
+Time: 23.02s | Event: person riding a bicycle   | Conf: 0.94
+Time: 23.36s | Event: a vehicle stopping        | Conf: 0.87
+Time: 24.02s | Event: a crowded scene           | Conf: 0.85
+Time: 24.69s | Event: person riding a motorcycle | Conf: 0.72
+Time: 25.53s | Event: person riding a motorcycle | Conf: 0.82
+Time: 25.69s | Event: person riding a bicycle   | Conf: 0.94
+Time: 26.19s | Event: a vehicle stopping        | Conf: 0.80
+Time: 27.19s | Event: person riding a bicycle   | Conf: 0.92
+Time: 27.36s | Event: person riding a motorcycle | Conf: 0.73
+Time: 27.53s | Event: a vehicle stopping        | Conf: 0.91
+Time: 28.03s | Event: person riding a motorcycle | Conf: 0.75
+Time: 28.53s | Event: a crowded scene           | Conf: 0.93
+Time: 28.86s | Event: person riding a motorcycle | Conf: 0.98
+Time: 29.36s | Event: a crowded scene           | Conf: 0.82
+Time: 30.03s | Event: a vehicle stopping        | Conf: 0.80
+Time: 31.03s | Event: a crowded scene           | Conf: 0.96
+Time: 31.53s | Event: person riding a motorcycle | Conf: 0.92
+Time: 31.70s | Event: a crowded scene           | Conf: 0.80
+Time: 32.03s | Event: person riding a bicycle   | Conf: 0.78
+Time: 32.87s | Event: person riding a motorcycle | Conf: 0.82
+Time: 33.03s | Event: a crowded scene           | Conf: 0.94
+Time: 33.20s | Event: a vehicle stopping        | Conf: 0.92
+Time: 33.53s | Event: person riding a bicycle   | Conf: 0.88
+Time: 34.37s | Event: person riding a bicycle   | Conf: 0.82
+Time: 35.04s | Event: person riding a motorcycle | Conf: 0.92
+Time: 35.37s | Event: a crowded scene           | Conf: 0.98
+Time: 35.70s | Event: a vehicle stopping        | Conf: 0.89
+Time: 35.87s | Event: a vehicle stopping        | Conf: 0.97
+Time: 36.37s | Event: person riding a bicycle   | Conf: 0.88
+Time: 36.70s | Event: a vehicle stopping        | Conf: 0.73
+Time: 36.87s | Event: a crowded scene           | Conf: 0.85
+Time: 37.70s | Event: a vehicle stopping        | Conf: 0.80
+Time: 38.54s | Event: person riding a motorcycle | Conf: 0.75
+Time: 38.87s | Event: person riding a bicycle   | Conf: 0.95
+Time: 39.21s | Event: a crowded scene           | Conf: 0.75
+Time: 39.37s | Event: a crowded scene           | Conf: 0.71
+Time: 39.87s | Event: person riding a motorcycle | Conf: 0.77
+Time: 40.04s | Event: person riding a bicycle   | Conf: 0.93
+Time: 40.21s | Event: person riding a motorcycle | Conf: 0.71
+Time: 41.37s | Event: a vehicle stopping        | Conf: 0.97
+Time: 41.54s | Event: a vehicle stopping        | Conf: 0.72
+Time: 42.04s | Event: a vehicle stopping        | Conf: 0.95
+Time: 42.88s | Event: person riding a motorcycle | Conf: 0.89
+Time: 43.04s | Event: a vehicle stopping        | Conf: 0.80
+Time: 43.38s | Event: person riding a bicycle   | Conf: 0.93
+Time: 44.38s | Event: person riding a bicycle   | Conf: 0.96
+Time: 45.21s | Event: a vehicle stopping        | Conf: 0.75
+Time: 45.88s | Event: person riding a motorcycle | Conf: 0.73
+Time: 46.71s | Event: a crowded scene           | Conf: 0.74
+Time: 48.21s | Event: a vehicle stopping        | Conf: 0.71
+Time: 48.72s | Event: person riding a motorcycle | Conf: 0.88
+Time: 49.22s | Event: a vehicle stopping        | Conf: 0.83
+Time: 49.38s | Event: person riding a bicycle   | Conf: 0.82
+Time: 50.05s | Event: a vehicle stopping        | Conf: 0.85
+Time: 50.22s | Event: a vehicle stopping        | Conf: 0.86
+Time: 50.38s | Event: a vehicle stopping        | Conf: 0.86
+Time: 51.38s | Event: a crowded scene           | Conf: 0.98
+Time: 51.72s | Event: person riding a motorcycle | Conf: 0.91
+Time: 51.89s | Event: person riding a bicycle   | Conf: 0.86
+Time: 52.55s | Event: a vehicle stopping        | Conf: 0.78
+Time: 53.22s | Event: a crowded scene           | Conf: 0.97
+Time: 53.55s | Event: a crowded scene           | Conf: 0.98
+Time: 55.05s | Event: a crowded scene           | Conf: 0.94
+Time: 56.72s | Event: a crowded scene           | Conf: 0.86
+Time: 57.06s | Event: a crowded scene           | Conf: 0.79
+Time: 58.73s | Event: a vehicle stopping        | Conf: 0.95
+Time: 60.23s | Event: a crowded scene           | Conf: 0.84
+Time: 60.73s | Event: person riding a motorcycle | Conf: 0.97
+Time: 61.23s | Event: person riding a motorcycle | Conf: 0.75
+Time: 61.39s | Event: a vehicle stopping        | Conf: 0.84
+Time: 62.73s | Event: person riding a motorcycle | Conf: 0.76
+Time: 63.06s | Event: a vehicle stopping        | Conf: 0.91
+Time: 63.23s | Event: person riding a bicycle   | Conf: 0.78
+Time: 63.90s | Event: a crowded scene           | Conf: 0.72
+Time: 64.23s | Event: a crowded scene           | Conf: 0.75
+Time: 64.40s | Event: a crowded scene           | Conf: 0.88
+Time: 65.40s | Event: person riding a bicycle   | Conf: 0.79
+Time: 65.73s | Event: person riding a bicycle   | Conf: 0.83
+Time: 66.40s | Event: a crowded scene           | Conf: 0.74
+Time: 66.57s | Event: person riding a bicycle   | Conf: 0.88
+Time: 67.23s | Event: person riding a bicycle   | Conf: 0.91
+Time: 67.57s | Event: a vehicle stopping        | Conf: 0.72
+Time: 67.73s | Event: person riding a motorcycle | Conf: 0.83
+Time: 68.57s | Event: person riding a motorcycle | Conf: 0.80
+Time: 69.24s | Event: a vehicle stopping        | Conf: 0.95
+Time: 69.74s | Event: a vehicle stopping        | Conf: 0.71
+Time: 69.90s | Event: person riding a motorcycle | Conf: 0.92
+Time: 70.24s | Event: a vehicle stopping        | Conf: 0.85
+Time: 71.74s | Event: a vehicle stopping        | Conf: 0.98
+Time: 72.57s | Event: a vehicle stopping        | Conf: 0.97
+Time: 73.24s | Event: person riding a motorcycle | Conf: 0.85
+Time: 73.41s | Event: a crowded scene           | Conf: 0.99
+Time: 73.74s | Event: a vehicle stopping        | Conf: 0.89
+Time: 73.91s | Event: person riding a bicycle   | Conf: 0.84
+Time: 74.74s | Event: person riding a bicycle   | Conf: 0.95
+Time: 75.41s | Event: person riding a motorcycle | Conf: 0.85
+Time: 75.91s | Event: a crowded scene           | Conf: 0.87
+Time: 77.24s | Event: person riding a bicycle   | Conf: 0.83
+Time: 77.41s | Event: person riding a motorcycle | Conf: 0.93
+Time: 78.58s | Event: person riding a bicycle   | Conf: 0.75
+Time: 78.91s | Event: a vehicle stopping        | Conf: 0.70
+Time: 79.41s | Event: person riding a motorcycle | Conf: 0.72
+Time: 79.75s | Event: person riding a bicycle   | Conf: 0.88
+Time: 80.25s | Event: a crowded scene           | Conf: 0.79
+Time: 80.41s | Event: a crowded scene           | Conf: 0.86
+Time: 81.75s | Event: person riding a motorcycle | Conf: 0.88
+Time: 84.42s | Event: person riding a motorcycle | Conf: 0.88
+Time: 85.09s | Event: person riding a motorcycle | Conf: 0.91
+Time: 85.25s | Event: person riding a bicycle   | Conf: 0.84
+Time: 87.25s | Event: a vehicle stopping        | Conf: 0.91
+Time: 87.59s | Event: a vehicle stopping        | Conf: 0.81
+Time: 88.09s | Event: person riding a bicycle   | Conf: 0.97

@@ -1,0 +1,14 @@
+Event Detection Log for test_video.mp4
+Events to detect: ['a person walking', 'a vehicle stopping', 'a crowded scene']
+
+Time: 0.67s | Event: a vehicle stopping   | Conf: 0.77
+Time: 1.33s | Event: a person walking     | Conf: 0.80
+Time: 1.50s | Event: a person walking     | Conf: 0.97
+Time: 1.67s | Event: a person walking     | Conf: 0.97
+Time: 2.00s | Event: a vehicle stopping   | Conf: 0.88
+Time: 2.50s | Event: a crowded scene      | Conf: 0.98
+Time: 2.67s | Event: a crowded scene      | Conf: 0.92
+Time: 3.67s | Event: a person walking     | Conf: 0.82
+Time: 4.00s | Event: a person walking     | Conf: 0.71
+Time: 4.33s | Event: a vehicle stopping   | Conf: 0.76
+Time: 4.83s | Event: a person walking     | Conf: 0.88
